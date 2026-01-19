@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Halmazelmélet Teljes</title>
+    <style>
+        body { background: #000; color: #fff; font-family: -apple-system, sans-serif; padding: 10px; line-height: 1.4; }
+        .section { border-left: 3px solid #007AFF; padding-left: 8px; margin-bottom: 20px; }
+        h1 { color: #FF9500; font-size: 20px; text-align: center; }
+        h2 { color: #5AC8FA; font-size: 17px; margin: 15px 0 5px 0; }
+        .card { background: #1C1C1E; border-radius: 8px; padding: 10px; margin: 5px 0; font-size: 15px; }
+        .formula { color: #FF3B30; font-weight: bold; background: #2C2C2E; padding: 2px 5px; border-radius: 4px; display: inline-block; margin: 2px 0; }
+        .overline { text-decoration: overline; }
+        ul { padding-left: 15px; margin: 5px 0; }
+        li { margin-bottom: 8px; }
+        b { color: #FFCC00; }
+    </style>
+</head>
+<body>
+
+    <h1>Halmazelmélet</h1>
+
+    <div class="section">
+        <h2>1. Alapfogalmak</h2>
+        <div class="card">
+            <ul>
+                <li><b>Alapfogalom:</b> a halmazt nem definiáljuk[cite: 3].</li>
+                <li><b>Tartozás:</b> a ∈ A jelöli, ha az elem a halmaz része[cite: 3].</li>
+                <li><b>Egyenlőség:</b> A = B, ha elemeik ugyanazok[cite: 4]. Feltétele: A ⊆ B és B ⊆ A[cite: 5].</li>
+                <li><b>Részhalmaz (⊆):</b> A minden eleme eleme B-nek is[cite: 6].</li>
+                <li><b>Valódi részhalmaz (⊂):</b> A része B-nek, de nem egyenlő vele[cite: 7].</li>
+                <li><b>Üres halmaz (Ø):</b> Nincs eleme. Minden halmaznak részhalmaza[cite: 8].</li>
+                <li><b>Hatványhalmaz (P(A)):</b> Az összes részhalmaz halmaza[cite: 9].</li>
+                <li><b>Univerzális halmaz (U):</b> A vizsgált alaphalmaz[cite: 10].</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Halmazműveletek</h2>
+        
+        <div class="card">
+            <b>Unió (A ∪ B):</b><br>
+            
+
+[Image of Venn diagram union]
+
+            Legalább az egyik halmazban benne vannak[cite: 12].<br>
+            <span class="formula">{x ∈ U : x ∈ A vagy x ∈ B}</span> [cite: 13]
+        </div>
+
+        <div class="card">
+            <b>Metszet (A ∩ B):</b><br>
+            
+
+[Image of Venn diagram intersection]
+
+            Mindkét halmazban benne vannak[cite: 14].<br>
+            <span class="formula">{x ∈ U : x ∈ A és x ∈ B}</span> [cite: 15]<br>
+            Ha A ∩ B = Ø, a halmazok <b>diszjunktak</b>[cite: 16].
+        </div>
+
+        <div class="card">
+            <b>Különbség (A \ B):</b><br>
+            
+
+[Image of Venn diagram set difference]
+
+            A-ban benne vannak, de B-ben nincsenek[cite: 17].<br>
+            <span class="formula">{x ∈ U : x ∈ A és x ∉ B}</span> [cite: 18]<br>
+            A \ B = A ∩ <span class="overline">B</span> [cite: 19]
+        </div>
+
+        <div class="card">
+            <b>Szimmetrikus különbség (A Δ B):</b><br>
+            Az unióban benne vannak, de a metszetben nem[cite: 20].<br>
+            <span class="formula">{x ∈ U : x ∈ A ∪ B és x ∉ A ∩ B}</span> [cite: 21]
+        </div>
+
+        <div class="card">
+            <b>Komplementer (<span class="overline">A</span>):</b><br>
+            
+
+[Image of Venn diagram complement]
+
+            Azon elemek U-ban, amik nem tartoznak A-hoz[cite: 22, 23].<br>
+            <span class="formula">{x ∈ U : x ∉ A}</span> [cite: 24]
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Műveleti tulajdonságok</h2>
+        <div class="card">
+            <ul>
+                <li><b>Idempotencia:</b> A ∩ A = A és A ∪ A = A[cite: 27].</li>
+                <li><b>Kommutativitás:</b> A ∩ B = B ∩ A és A ∪ B = B ∪ A[cite: 28].</li>
+                <li><b>Asszociativitás:</b> A műveletek csoportosíthatók[cite: 29].</li>
+                <li><b>Disztributivitás:</b> (A ∪ B) ∩ C = (A ∩ C) ∪ (B ∩ C)[cite: 30, 31].</li>
+                <li><b>Abszorptivitás:</b> (A ∪ B) ∩ A = A és (A ∩ B) ∪ A = A[cite: 32].</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. De Morgan & Extra</h2>
+        <div class="card">
+            
+            <b>De Morgan 1:</b> <span class="overline">A ∩ B</span> = <span class="overline">A</span> ∪ <span class="overline">B</span> [cite: 37]<br>
+            (Metszet komplementere = komplementerek uniója) [cite: 36]
+        </div>
+        <div class="card">
+            <b>De Morgan 2:</b> <span class="overline">A ∪ B</span> = <span class="overline">A</span> ∩ <span class="overline">B</span> [cite: 40]<br>
+            (Unió komplementere = komplementerek metszete) [cite: 38, 39]
+        </div>
+        <div class="card">
+            <b>További szabályok:</b><br>
+            - <span class="overline"><span class="overline">A</span></span> = A (Kettős negáció) [cite: 42]<br>
+            - A ∩ <span class="overline">A</span> = Ø [cite: 43]<br>
+            - A ∪ <span class="overline">A</span> = U [cite: 44]
+        </div>
+    </div>
+
+    <p style="text-align:center; font-size:10px; color:#666;">Forrás: Halmazelmélet alapjai PDF</p>
+    <div style="height: 40px;"></div>
+
+</body>
+</html>
